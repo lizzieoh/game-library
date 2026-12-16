@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: data:; style-src 'self' 'unsafe-inline'; font-src 'none'; connect-src 'self' data: blob:; object-src 'none'; form-action 'none'; base-uri 'self'"><script src="/game-library/runtime.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#10120f">
+<title>Aspen Shutter · Snow League</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script defer src="/game-library/lettering.js"></script><script defer src="/game-library/print.js"></script><script defer src="/game-library/game-type.js"></script></head><body>
+<header class="bar"><a href="/game-library/#aspen">← All games</a><span>Snow League <i></i> Aspen</span><button id="audio" aria-label="Mute sound" aria-pressed="false">Sound on</button></header>
+<main><div id="stage" tabindex="-1" aria-label="Aspen photo game"><div id="scene"></div><div class="glass"></div>
+<div class="view-ui" id="hud" hidden><div class="assignment"><span id="filmCount">01 / 03</span><div><b id="missionTitle">The wide</b><small id="missionCue"></small></div></div>
+<div id="finder"><i></i><i></i><i></i><i></i><span></span><b id="finderLens"></b></div>
+<div id="develop" hidden><img id="developPhoto" alt=""><div><b id="developHeadline"></b><small id="developAdvice"></small></div></div></div>
+<div id="flash"></div><section class="screen intro" id="intro"><div class="intro-copy"><p class="eyebrow">Sideline photography</p>
+<h1>Aspen<br><em>Shutter</em></h1><p class="dek">File a three-picture story.<br>The crowd. The grab. The landing.</p>
+<button id="start" disabled>Loading film…</button></div></section>
+<section class="screen end" id="end" hidden><div class="end-head"><div><p class="eyebrow">Aspen · contact sheet</p><h2>Your roll</h2></div><p class="total"><strong id="total">0</strong> / 300</p></div><div id="prints"></div><div class="end-actions"><button id="restart">Shoot another roll</button><button class="secondary" id="save">Save contact sheet</button></div></section>
+<div class="screen error" id="error" hidden><p id="errorMessage"></p><button onclick="location.reload()">Reload</button></div></div>
+<div class="controls"><p id="hint"><b>Aim</b> Mouse / arrows <span>·</span> <b>Lens</b> 1–3 <span>·</span> <b>Shoot</b> Click / Space</p>
+<div class="camera-controls"><div class="lenses" role="group" aria-label="Focal length"><button data-lens="0">28<span> mm</span></button><button data-lens="1">50<span> mm</span></button><button data-lens="2">85<span> mm</span></button></div>
+<button id="shutter" aria-label="Take photograph" disabled><span class="disc"></span> Shutter</button></div></div><ol class="shotlist" id="shotlist" aria-label="Shot list"><li><span>01</span> Crowd &amp; pipe <b>28 mm</b></li><li><span>02</span> The grab <b>85 mm</b></li><li><span>03</span> Back to snow <b>50 mm</b></li></ol></main>
+<script src="vendor/three.min.js"></script><script src="audio/game-audio-classic.js"></script><script src="game.js"></script></body></html>

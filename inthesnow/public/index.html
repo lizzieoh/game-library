@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: data:; style-src 'self' 'unsafe-inline'; font-src 'none'; connect-src 'self' data: blob:; object-src 'none'; form-action 'none'; base-uri 'self'"><script src="/game-library/runtime.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>fal in the snow</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="/game-library/inthesnow/public/style.css">
+<script defer src="/game-library/lettering.js"></script><script defer src="/game-library/print.js"></script><script defer src="/game-library/game-type.js"></script></head>
+<body data-phase="loading">
+<canvas id="view" aria-label="Live 3D snowboard ride"></canvas>
+<div id="loading"><span class="logo"><img alt="fal" src="/game-library/inthesnow/art/mark.png">in the snow</span><span id="loadText" class="label">Grooming the pipe…</span></div>
+<div id="menu">
+<header><button class="logo" id="home" aria-label="fal in the snow, home"><img alt="fal" src="/game-library/inthesnow/art/mark.png">in the snow</button>
+<div class="row"><button class="glass small" id="sound">Sound on</button><button class="glass small" id="guide">How to ride</button></div></header>
+<section id="lodge">
+ <div class="modeList">
+  <button id="half" class="mode" aria-pressed="true">Halfpipes</button>
+  <button id="free" class="mode" aria-pressed="false">Freeride</button>
+ </div>
+ <p id="lead">One shared pipe. See how high you can take it.</p>
+ <div class="row"><button class="primary" id="go">Drop in <span>↘</span></button><button id="photo" class="glass">Add my photo</button></div>
+ <button id="again" class="text" hidden>Ride my mountain ↗</button>
+</section>
+<div class="turner"><button id="prev" aria-label="Turn left">←</button><span id="look">Sample rider</span><button id="next" aria-label="Turn right">→</button></div>
+<section id="fit">
+ <button class="text" id="backfit">← Back</button><h1>Your rider</h1>
+ <p>Choose a clear, front-facing portrait with both eyes visible. Your photo stays in this tab.</p>
+ <div class="row"><button class="ink" id="choosePhoto">Choose a photo</button><button id="sample" class="glass" hidden>Use sample</button></div>
+ <input id="file" type="file" accept="image/jpeg,image/png,image/webp,image/avif" hidden>
+ <p id="photoResult" role="status"></p>
+ <div id="tones" hidden><label class="label">Skin tone</label><div class="swatches" id="skin"></div><label class="label">Hair</label><div class="swatches" id="hair"></div></div>
+ <button id="done" class="primary">Done <span>↗</span></button>
+</section>
+</div>
+<section id="maker">
+ <div class="row space"><button class="text back">← Back</button><span class="label">Freeride</span></div>
+ <h1>Make a mountain</h1>
+ <form id="makeForm"><textarea rows="2" id="words" maxlength="400" aria-label="Describe a mountain" required></textarea><button class="ink" id="generate">Show 3 slopes ↗</button></form>
+ <p class="hint" id="promptHint">Try a bowl, ridge or gully. Set the steepness, trees, lake, light and wind lips.</p>
+ <div id="options"></div>
+</section>
+<section id="scout">
+ <div id="mapnav" class="row space"><div class="row"><button class="glass small" id="optionsBack">← Slopes</button><button class="glass small" id="viewpoint">At the top</button></div>
+ <div id="compare" class="row" hidden><button id="before">Before</button><button id="after">After</button></div></div>
+ <div id="edits">
+ <div id="desc"><h2 id="mountName"></h2><p id="summary"></p></div>
+ <form id="changeForm"><input type="text" maxlength="350" id="change" aria-label="Change this mountain" placeholder="What would you change?" required><button id="edit" class="ink">Apply ↗</button></form>
+ <button class="primary" id="ride">Ride this <span>↘</span></button>
+ <div id="tip" class="row"><button id="suggest" class="text">Try the two-lip edit</button><button type="button" class="text" id="vocab">What can I say?</button><span id="editStatus" role="status"></span></div>
+ </div>
+</section>
+<section id="hud">
+ <div class="row space"><div class="meter"><span id="kph"></span><span class="label"> km/h</span><span class="label" id="status"></span></div>
+ <div class="row"><button class="glass small" id="retry">Retry <kbd>R</kbd></button><button class="glass small" id="pause">Pause <kbd>Esc</kbd></button></div></div>
+ <div id="distance" hidden class="label"></div>
+ <div id="cues" class="label"></div>
+ <div id="touch"><button data-key="ArrowLeft">←</button><button data-key="ArrowRight">→</button><button data-key="ArrowDown">Brake</button><button data-key="Space">Load</button><button data-key="KeyG">Grab</button></div>
+</section>
+<div id="break" class="veil">
+ <div class="sheet">
+ <p class="label" id="runName"></p><h1 id="result"></h1><p id="stats"></p>
+ <div class="row"><button id="resume" class="primary">Resume ↘</button><button class="ink" id="replay">Retry</button></div>
+ <div class="row"><button class="text" id="reshape">Edit mountain</button><button class="text back">Back to modes</button></div>
+ </div>
+</div>
+<dialog id="phrases"><div class="row space"><h2>Local edits</h2><button class="small glass" id="closeWords">Close</button></div>
+<h3>Shape the snow</h3><p>Try a wide bowl, a narrow ridge or rolling gullies. Make it steeper or gentler. Open the middle.</p>
+<h3>Move the features</h3><p>Place sparse or dense pines and up to five wind lips. Say “swap the pines and jumps”, “move the second jump left” or “remove the trees”.</p>
+<h3>Keep talking</h3><p>After adding one jump, say “move it left”, then “add another one”. When both features are in play, name the one you mean.</p>
+<h3>Set the view</h3><p>Ask for a lake, dawn, midday, late afternoon or overcast light. The editor reads these phrases locally. It may ignore other details.</p>
+</dialog>
+<dialog id="help"><div class="row space"><h2>How to ride</h2><button class="close glass small">Close</button></div>
+ <dl><dt>← → or A D</dt><dd>Carve left or right</dd><dt>Space</dt><dd>Bend your knees. Release to extend.</dd><dt>G</dt><dd>Hold an Indy. Add ← for nose or → for tail.</dd><dt>↓ or S</dt><dd>Scrub speed</dd><dt>R</dt><dd>Retry immediately</dd><dt>Esc</dt><dd>Pause or resume</dd><dt>H / M</dt><dd>Hide controls / toggle sound</dd></dl>
+ <h3>Halfpipes</h3><p>Let the board run for a low slash. For air, hold Space as you drop, then let go as the far wall starts to curve up. Release G before you touch down.</p>
+ <h3>Freeride</h3><p>Tap to set your heading. Countersteer to straighten out. Aim for the crest of a lip with speed and the board will leave the snow on its own.</p>
+</dialog>
+<script src="/game-library/inthesnow/public/snow.js"></script></body></html>

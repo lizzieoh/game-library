@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'none'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>Game library · fal</title>
+<meta property="og:title" content="Game library · fal">
+<meta property="og:image" content="https://lizzieoh.github.io/game-library/frames/hub.jpg">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="fal-ui.css">
+<link rel="stylesheet" href="library.css">
+<script defer src="catalog.js"></script>
+<script defer src="lettering.js"></script>
+<script defer src="print.js"></script>
+<script defer src="library.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1 class="fal-display">Game library</h1>
+    <span class="fal-label fal-num" id="summary"></span>
+  </header>
+  <div class="shelf">
+    <section class="fal-panel directory" aria-label="Games">
+      <div class="fal-tray fal-tray--full" role="tablist" aria-label="Browse games">
+        <button class="fal-tab" role="tab" id="all" aria-controls="entries" aria-selected="true">All games</button>
+        <button class="fal-tab" role="tab" id="playable" aria-controls="entries" aria-selected="false" tabindex="-1">Playable</button>
+        <button class="fal-tab" role="tab" id="previews" aria-controls="entries" aria-selected="false" tabindex="-1">Previews</button>
+      </div>
+      <div class="find">
+        <input class="fal-input" id="query" type="text" role="searchbox" aria-label="Search games" autocomplete="off" spellcheck="false">
+        <label for="query" id="hint" class="fal-label">Search games</label>
+        <button class="fal-icon-btn" id="clear" aria-label="Clear search" hidden><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M5 5l10 10M5 15 15 5"/></svg></button>
+      </div>
+      <hr class="fal-rule">
+      <div id="entries" role="tabpanel" aria-labelledby="all">
+        <div id="choices"></div>
+        <span id="empty" role="status" class="fal-label" hidden>No results</span>
+      </div>
+    </section>
+    <section class="fal-panel detail" id="detail" aria-label="Selected game">
+      <div class="fal-media" id="screen">
+        <img id="poster" alt="">
+        <video playsinline muted id="movie" preload="none" hidden></video>
+        <span id="edition" class="fal-badge fal-badge--neutral fal-badge--mono fal-media__tag fal-media__tag--left"></span>
+      </div>
+      <div class="caption">
+        <div class="description" aria-live="polite">
+          <h2 id="name"></h2>
+          <span class="fal-label" id="note"></span>
+        </div>
+        <a class="fal-btn fal-btn--primary" id="play" hidden>Play</a>
+        <button class="fal-btn fal-btn--primary" id="watch" hidden>Watch</button>
+      </div>
+      <hr class="fal-rule">
+      <nav class="fal-row fal-row--between" aria-label="Game navigation">
+        <div class="arrows">
+          <button class="fal-icon-btn" id="prev" aria-label="Previous game"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 4l-6 6 6 6M3 10h14"/></svg></button>
+          <span id="ordinal" class="fal-label fal-num"></span>
+          <button class="fal-icon-btn" id="next" aria-label="Next game"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M11 4l6 6-6 6M17 10H3"/></svg></button>
+        </div>
+        <div class="tools">
+          <button class="fal-btn fal-btn--quiet" id="copy">Copy link</button>
+          <button class="fal-icon-btn" aria-label="Fullscreen" id="bigger"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg></button>
+        </div>
+      </nav>
+    </section>
+  </div>
+</main>
+</body></html>

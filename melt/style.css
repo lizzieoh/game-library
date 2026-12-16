@@ -1,0 +1,46 @@
+:root { color-scheme: dark; font-family: "Helvetica Neue", Inter, Arial, sans-serif; color: #edeae4; background: #090b0d; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { height: 100vh; height: 100dvh; min-height: 300px; display: grid; grid-template-rows: auto minmax(0,1fr) auto; padding: 0 clamp(14px, 2.6vw, 42px); background: #090b0d; }
+header, footer { display: flex; align-items: center; gap: 18px; }
+header { justify-content: space-between; min-height: 62px; padding-top: env(safe-area-inset-top); }
+h1, p { margin: 0; }
+h1 { font-size: clamp(19px, 2.1vw, 31px); line-height: 1; font-weight: 520; letter-spacing: -.052em; }
+.brand { color: #c8c9c6; font-size: clamp(11px, 1.1vw, 15px); letter-spacing: -.025em; }
+.brand span { color: #788081; margin: 0 .15em; }
+#stage { position: relative; width: 100%; min-height: 0; overflow: hidden; background: #12202a url("./assets/meltwater.jpg") center / cover; }
+canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+canvas[data-mode="demo"] { cursor: grab; }
+canvas:active[data-mode="demo"] { cursor: grabbing; }
+#notice { position: absolute; left: 50%; bottom: 9%; transform: translateX(-50%); padding: 8px 13px; max-width: 90%; width: max-content; text-align: center; font-size: 13px; line-height: 1.5; color: #d1d8d7; background: #12191beb; border-radius: 4px; pointer-events: none; }
+#notice:empty { display: none; }
+footer { min-height: 76px; padding: 9px 0 max(9px, env(safe-area-inset-bottom)); }
+button { background: transparent; color: #d1d4d2; min-height: 39px; padding: 0 14px; border: 1px solid #414547; border-radius: 100px; font-family: inherit; font-size: 13px; font-weight: 500; cursor: pointer; }
+button:hover { background: #202527; }
+button:focus-visible { outline: 2px solid #dcebb8; outline-offset: 3px; }
+button:disabled { opacity: .65; cursor: wait; }
+.modes { display: flex; gap: 2px; border: 1px solid #414547; padding: 2px; border-radius: 100px; flex: none; }
+.modes button { border: 0; min-height: 34px; }
+.modes button[aria-pressed="true"] { color: #102028; background: #cbe2e8; }
+#guide { font-size: 13px; line-height: 1.4; color: #abb1b0; }
+.actions { display: flex; gap: 7px; margin-left: auto; align-items: center; flex: none; }
+#full { width: 40px; padding: 0; display: grid; place-items: center; }
+:fullscreen { padding: 0; }
+:fullscreen header, :fullscreen footer { display: none; }
+:fullscreen { display: block; }
+:fullscreen #stage { height: 100%; }
+.immersive { position: fixed; inset: 0; padding: 0; display: block; z-index: 1; }
+.immersive #stage { height: 100%; }
+.immersive header, .immersive footer { display: none; }
+#leave-full { display: none; position: absolute; right: 12px; top: 12px; background: #0d1114d9; }
+:fullscreen #leave-full, .immersive #leave-full { display: inline-flex; align-items: center; opacity: 0; }
+:fullscreen #stage:hover #leave-full, :fullscreen #leave-full:focus-visible, .immersive #leave-full { opacity: 1; }
+@media (hover:none) { :fullscreen #leave-full { opacity: 1; } }
+.file-preview canvas, .file-preview .modes, .file-preview .actions { display: none; }
+.file-preview video { width: 100%; height: 100%; object-fit: contain; }
+@media (max-width: 640px) {
+  main { padding: 0 12px; }
+  header { min-height: 52px; }
+  footer { flex-wrap: wrap; gap: 7px; padding: 10px 0 max(10px, env(safe-area-inset-bottom)); }
+  #guide { order: 3; width: 100%; font-size: 12px; }
+}

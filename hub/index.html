@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: data:; style-src 'self' 'unsafe-inline'; font-src 'none'; connect-src 'self' data: blob:; object-src 'none'; form-action 'none'; base-uri 'self'"><script src="/game-library/runtime.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>snowfal · Play</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="fal-ui.css">
+  <link rel="stylesheet" href="modes.css">
+<script defer src="/game-library/lettering.js"></script><script defer src="/game-library/print.js"></script><script defer src="/game-library/game-type.js"></script></head>
+<body>
+  <main id="home" hidden>
+    <header class="fal-row fal-row--between">
+      <h1 class="fal-display">snowfal</h1>
+      <nav aria-label="Rider and controls">
+        <a class="fal-btn fal-btn--quiet" href="?play=studio">Rider studio</a>
+        <a class="fal-btn fal-btn--quiet" href="?play=camera">Body control</a>
+        <a class="fal-btn fal-btn--quiet" href="?play=controls">Controls</a>
+      </nav>
+    </header>
+    <div class="layout">
+      <section aria-label="Featured run">
+        <a class="fal-media" href="?play=treeline" aria-label="Ride Treeline">
+          <img src="treeline.jpg" width="1600" height="900" alt="Carving through the trees on Treeline">
+          <span class="fal-media__tag fal-media__tag--left fal-badge fal-badge--neutral fal-badge--mono fal-num">Treeline · 390 m</span>
+        </a>
+        <div class="featured-actions">
+          <a class="fal-btn fal-btn--primary" href="?play=treeline">Ride Treeline</a>
+          <a class="fal-btn fal-btn--quiet" href="?play=watch">Watch run</a>
+        </div>
+      </section>
+      <div id="mainModes"></div>
+    </div>
+    <div id="moreModes"></div>
+  </main>
+  <main id="play" hidden>
+    <nav aria-label="Switch game">
+      <a href="./" class="fal-btn fal-btn--quiet" id="exit">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 4l-6 6 6 6M3 10h14"/></svg>
+        All modes
+      </a>
+      <select id="switcher" aria-label="Switch mode" class="fal-input"></select>
+      <button class="fal-icon-btn" id="expand" aria-label="Fullscreen">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg>
+      </button>
+    </nav>
+    <div id="frame"><span role="status" class="fal-label">Loading game…</span></div>
+  </main>
+  <script type="module" src="modes.js"></script>
+</body>
+</html>

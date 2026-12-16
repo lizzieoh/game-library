@@ -1,0 +1,168 @@
+{
+ "star": {
+  "name": "celesta",
+  "sustain": false,
+  "takes": [
+   {
+    "file": "assets/instruments/v3/star-1.wav",
+    "root": 84.001,
+    "loop": null,
+    "rms": 0.2804,
+    "src": "star-b"
+   },
+   {
+    "file": "assets/instruments/v3/star-2.wav",
+    "root": 93.05,
+    "loop": null,
+    "rms": 0.2989,
+    "src": "z-cel-a6"
+   },
+   {
+    "file": "assets/instruments/v3/star-3.wav",
+    "root": 93.03,
+    "loop": null,
+    "rms": 0.2927,
+    "src": "z-cel-d7"
+   }
+  ],
+  "source": "recorded one-shots generated on fal (fal-ai/elevenlabs/sound-effects/v2)"
+ },
+ "dew": {
+  "name": "marimba",
+  "sustain": false,
+  "takes": [
+   {
+    "file": "assets/instruments/v3/dew-1.wav",
+    "root": 72.126,
+    "loop": null,
+    "rms": 0.3149,
+    "src": "mar-a"
+   },
+   {
+    "file": "assets/instruments/v3/dew-2.wav",
+    "root": 72.098,
+    "loop": null,
+    "rms": 0.3459,
+    "src": "mar-b"
+   }
+  ],
+  "source": "recorded one-shots generated on fal (fal-ai/elevenlabs/sound-effects/v2)"
+ },
+ "cat": {
+  "name": "harp",
+  "sustain": false,
+  "takes": [
+   {
+    "file": "assets/instruments/v3/cat-1.wav",
+    "root": 63.988,
+    "loop": null,
+    "rms": 0.3682,
+    "src": "z-harp-e4"
+   },
+   {
+    "file": "assets/instruments/v3/cat-2.wav",
+    "root": 69.03,
+    "loop": null,
+    "rms": 0.2084,
+    "src": "harp-a"
+   },
+   {
+    "file": "assets/instruments/v3/cat-3.wav",
+    "root": 68.983,
+    "loop": null,
+    "rms": 0.1892,
+    "src": "harp-b"
+   },
+   {
+    "file": "assets/instruments/v3/cat-4.wav",
+    "root": 72.054,
+    "loop": null,
+    "rms": 0.2724,
+    "src": "z-harp-c5"
+   }
+  ],
+  "source": "recorded one-shots generated on fal (fal-ai/elevenlabs/sound-effects/v2)"
+ },
+ "bunny": {
+  "name": "upright bass",
+  "sustain": false,
+  "takes": [
+   {
+    "file": "assets/instruments/v3/bunny-1.wav",
+    "root": 35.965,
+    "loop": null,
+    "rms": 0.3554,
+    "src": "s-bass-c2"
+   },
+   {
+    "file": "assets/instruments/v3/bunny-2.wav",
+    "root": 40.005,
+    "loop": null,
+    "rms": 0.3128,
+    "src": "t-bass-e2"
+   },
+   {
+    "file": "assets/instruments/v3/bunny-3.wav",
+    "root": 43.043,
+    "loop": null,
+    "rms": 0.3338,
+    "src": "s-bass-g2"
+   },
+   {
+    "file": "assets/instruments/v3/bunny-4.wav",
+    "root": 48.054,
+    "loop": null,
+    "rms": 0.3635,
+    "src": "t-bass-c3"
+   }
+  ],
+  "source": "recorded one-shots generated on fal (fal-ai/elevenlabs/sound-effects/v2)"
+ },
+ "berry": {
+  "name": "clarinet",
+  "sustain": true,
+  "takes": [
+   {
+    "file": "assets/instruments/v4/berry-1.wav",
+    "root": 52.286,
+    "loop": [
+     0.60079,
+     1.50408
+    ],
+    "rms": 0.2032,
+    "src": "cl-e4"
+   },
+   {
+    "file": "assets/instruments/v4/berry-2.wav",
+    "root": 62.078,
+    "loop": [
+     0.60317,
+     1.50472
+    ],
+    "rms": 0.4431,
+    "src": "cl-d5"
+   },
+   {
+    "file": "assets/instruments/v4/berry-3.wav",
+    "root": 69.211,
+    "loop": [
+     0.60048,
+     1.50293
+    ],
+    "rms": 0.3519,
+    "src": "cl-a4a"
+   },
+   {
+    "file": "assets/instruments/v4/berry-4.wav",
+    "root": 69.24,
+    "loop": [
+     0.60186,
+     1.50365
+    ],
+    "rms": 0.4312,
+    "src": "cl-a4b"
+   }
+  ],
+  "source": "held notes generated on fal (elevenlabs/sound-effects/v3)"
+ }
+}

@@ -1,0 +1,45 @@
+[hidden] { display: none !important }
+body { background: var(--surface) }
+#home { max-width: 1536px; margin: auto; padding: 32px 48px 48px }
+header { margin-bottom: 32px }
+nav, .featured-actions { display: flex; align-items: center; gap: 8px }
+.layout { display: grid; grid-template-columns: 1.68fr 1fr; gap: 48px }
+.layout section { min-width: 0 }
+.fal-media { display: block }
+.featured-actions { margin-top: 16px }
+#mainModes, #moreModes { display: grid; gap: 24px; align-content: start }
+#moreModes { margin-top: 24px }
+h2 { margin-bottom: 12px }
+#mainModes section+section, #moreModes section { padding-top: 16px; border-top: 1px dotted var(--rule) }
+.options { display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px }
+.options .fal-btn { justify-content: space-between }
+#moreModes .options { grid-template-columns: repeat(6,minmax(0,1fr)) }
+#moreModes section:last-child .options { grid-template-columns: repeat(4,minmax(0,1fr)) }
+#play { height: 100dvh; display: flex; flex-direction: column; background: var(--surface) }
+#play nav { padding: 8px 24px; gap: 16px; justify-content: space-between }
+#switcher { width: auto; min-width: 0; max-width: 50vw; font: 500 var(--fs-ui)/1 var(--font-ui); color: var(--ink) }
+#switcher:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px }
+#frame { position: relative; flex: 1; background: var(--page); display: grid; place-items: center }
+iframe { position: absolute; inset: 0; border: 0; width: 100%; height: 100% }
+@media(max-width: 991px) {
+  #home { padding: 24px }
+  .layout { gap: 24px; grid-template-columns: 1.1fr 1fr }
+  #moreModes .options { grid-template-columns: repeat(4,minmax(0,1fr)) }
+  .featured-actions { flex-wrap: wrap }
+}
+@media(max-width: 767px) {
+  #home { padding: 16px }
+  header { margin-bottom: 24px }
+  .layout { grid-template-columns: 1fr }
+  #moreModes .options, #moreModes section:last-child .options { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  #play nav { gap: 4px; padding: 4px 16px }
+  #home nav { flex-wrap: wrap; gap: 4px }
+  .featured-actions { gap: 4px }
+  .options .fal-btn { white-space: normal; text-align: left; min-height: 36px; height: auto }
+}
+@media(max-width: 479px) {
+  #home nav { width: 100% }
+  #home nav .fal-btn { flex: 1 }
+  #home .featured-actions .fal-btn { flex: 1 }
+  #switcher { max-width: 44vw }
+}

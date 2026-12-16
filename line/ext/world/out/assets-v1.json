@@ -1,0 +1,377 @@
+{
+ "version": 1,
+ "course": "course-v5.json",
+ "totalBytes": 43381127,
+ "requiredBytes": 20161064,
+ "files": [
+  {
+   "path": "course-v5.json",
+   "kind": "course",
+   "bytes": 231160,
+   "tris": null,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "height-v1.bin",
+   "kind": "heightfield",
+   "bytes": 2752964,
+   "tris": null,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "surface-v1.bin",
+   "kind": "surface mask",
+   "bytes": 688241,
+   "tris": null,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/terrain/terrain-lod0-v1.glb",
+   "kind": "terrain chunks",
+   "bytes": 5749960,
+   "tris": 1464000,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/terrain/terrain-lod1-v1.glb",
+   "kind": "terrain chunks",
+   "bytes": 2055324,
+   "tris": 388800,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/terrain/terrain-lod2-v1.glb",
+   "kind": "terrain chunks",
+   "bytes": 883864,
+   "tris": 108600,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/terrain/far-ring-v4.glb",
+   "kind": "far ring",
+   "bytes": 115532,
+   "tris": 27360,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/terrain/terrain-mask-v1.png",
+   "kind": "terrain mask",
+   "bytes": 131464,
+   "tris": null,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/trees/trees-lod0-v1.glb",
+   "kind": "trees lod0 (3 variants)",
+   "bytes": 759836,
+   "tris": {
+    "a": 1144,
+    "b": 1528,
+    "c": 1968
+   },
+   "licence": "generated; branch cards baked from Poly Haven fir_tree_01 (CC0)",
+   "source": "https://polyhaven.com/a/fir_tree_01",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/trees/trees-lod1-v1.glb",
+   "kind": "trees lod1",
+   "bytes": 695200,
+   "tris": {
+    "a": 364,
+    "b": 460,
+    "c": 664
+   },
+   "licence": "generated; CC0 source",
+   "source": "https://polyhaven.com/a/fir_tree_01",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/trees/branch-atlas-v1.webp",
+   "kind": "branch atlas (also embedded in tree glbs)",
+   "bytes": 604242,
+   "tris": null,
+   "licence": "baked from CC0 fir_tree_01",
+   "source": "https://polyhaven.com/a/fir_tree_01",
+   "firstPlayable": false
+  },
+  {
+   "path": "assets/trees/impostor-atlas-v1.webp",
+   "kind": "tree impostors",
+   "bytes": 124526,
+   "tris": 2,
+   "licence": "generated from CC0",
+   "source": "https://polyhaven.com/a/fir_tree_01",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/rocks/rock-0-lod0-v1.glb",
+   "kind": "rock rock_07 lod0",
+   "bytes": 81072,
+   "tris": 1600,
+   "licence": "CC0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/rock_07",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/rocks/rock-0-lod1-v1.glb",
+   "kind": "rock rock_07 lod1",
+   "bytes": 68704,
+   "tris": 320,
+   "licence": "CC0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/rock_07",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/rocks/rock-1-lod0-v1.glb",
+   "kind": "rock rock_09 lod0",
+   "bytes": 80944,
+   "tris": 1598,
+   "licence": "CC0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/rock_09",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/rocks/rock-1-lod1-v1.glb",
+   "kind": "rock rock_09 lod1",
+   "bytes": 71404,
+   "tris": 320,
+   "licence": "CC0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/rock_09",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/rocks/rock-2-lod0-v1.glb",
+   "kind": "rock rock_face_01 lod0",
+   "bytes": 123320,
+   "tris": 1599,
+   "licence": "CC0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/rock_face_01",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/rocks/rock-2-lod1-v1.glb",
+   "kind": "rock rock_face_01 lod1",
+   "bytes": 113004,
+   "tris": 320,
+   "licence": "CC0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/rock_face_01",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/features/kicker-k6-v2.glb",
+   "kind": "feature k6",
+   "bytes": 16460,
+   "tris": 1060,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/features/kicker-k10-v2.glb",
+   "kind": "feature k10",
+   "bytes": 16388,
+   "tris": 1096,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/features/kicker-k14-v2.glb",
+   "kind": "feature k14",
+   "bytes": 17812,
+   "tris": 1288,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/features/hip-hip1-v1.glb",
+   "kind": "feature hip1",
+   "bytes": 6428,
+   "tris": 256,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/features/rail-rail1-v2.glb",
+   "kind": "feature rail1",
+   "bytes": 5848,
+   "tris": 428,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/features/box-box1-v1.glb",
+   "kind": "feature box1",
+   "bytes": 4532,
+   "tris": 30,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/features/gate-start-v1.glb",
+   "kind": "feature gate",
+   "bytes": 22372,
+   "tris": 1952,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/features/finish-corral-v2.glb",
+   "kind": "feature finish",
+   "bytes": 159028,
+   "tris": 18076,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/textures/snow-groomed-albedo-1k-v1.webp",
+   "kind": "snow groomed albedo",
+   "bytes": 25642,
+   "tris": null,
+   "licence": "CC0 (ambientCG)",
+   "source": "https://ambientcg.com/view?id=Snow003",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/textures/snow-groomed-normal-2k-v1.webp",
+   "kind": "snow groomed normal",
+   "bytes": 1370596,
+   "tris": null,
+   "licence": "CC0 (ambientCG)",
+   "source": "https://ambientcg.com/view?id=Snow003",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/textures/snow-groomed-rough-1k-v1.webp",
+   "kind": "snow groomed rough",
+   "bytes": 320186,
+   "tris": null,
+   "licence": "CC0 (ambientCG)",
+   "source": "https://ambientcg.com/view?id=Snow003",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/textures/snow-powder-albedo-1k-v1.webp",
+   "kind": "snow powder albedo",
+   "bytes": 12448,
+   "tris": null,
+   "licence": "CC0 (ambientCG)",
+   "source": "https://ambientcg.com/view?id=Snow010A",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/textures/snow-powder-normal-2k-v1.webp",
+   "kind": "snow powder normal",
+   "bytes": 830998,
+   "tris": null,
+   "licence": "CC0 (ambientCG)",
+   "source": "https://ambientcg.com/view?id=Snow010A",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/textures/snow-powder-rough-1k-v1.webp",
+   "kind": "snow powder rough",
+   "bytes": 393714,
+   "tris": null,
+   "licence": "CC0 (ambientCG)",
+   "source": "https://ambientcg.com/view?id=Snow010A",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/textures/snow-hardpack-albedo-1k-v1.webp",
+   "kind": "snow hardpack albedo",
+   "bytes": 8546,
+   "tris": null,
+   "licence": "CC0 (ambientCG)",
+   "source": "https://ambientcg.com/view?id=Snow005",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/textures/snow-hardpack-normal-1k-v1.webp",
+   "kind": "snow hardpack normal",
+   "bytes": 438296,
+   "tris": null,
+   "licence": "CC0 (ambientCG)",
+   "source": "https://ambientcg.com/view?id=Snow005",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/textures/snow-hardpack-rough-1k-v1.webp",
+   "kind": "snow hardpack rough",
+   "bytes": 110808,
+   "tris": null,
+   "licence": "CC0 (ambientCG)",
+   "source": "https://ambientcg.com/view?id=Snow005",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/textures/corduroy-normal-v1.webp",
+   "kind": "corduroy detail normal",
+   "bytes": 53506,
+   "tris": null,
+   "licence": "generated (fal rider world, own)",
+   "source": null,
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/sky/sky-horn-koppe-snow-1k-v1.hdr",
+   "kind": "hdri 1k (IBL)",
+   "bytes": 1298435,
+   "tris": null,
+   "licence": "CC0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/horn-koppe_snow",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/sky/sky-horn-koppe-snow-4k-ldr-v1.webp",
+   "kind": "sky background 4k LDR",
+   "bytes": 322502,
+   "tris": null,
+   "licence": "CC0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/horn-koppe_snow",
+   "firstPlayable": true
+  },
+  {
+   "path": "assets/sky/sky-horn-koppe-snow-1k-v1.hdr",
+   "kind": "hdri 4k (optional)",
+   "bytes": 22615821,
+   "tris": null,
+   "licence": "CC0 (Poly Haven)",
+   "source": "https://polyhaven.com/a/horn-koppe_snow",
+   "firstPlayable": false
+  }
+ ],
+ "visibleTrisEstimate": {
+  "terrain": 230000,
+  "trees": 200000,
+  "rocks": 20000,
+  "features": 26000,
+  "farRing": 27360,
+  "total": 503000,
+  "budget": 1200000
+ },
+ "notes": "sizes after meshopt/quantize; webp textures; KTX2 not used (toktx unavailable)"
+}

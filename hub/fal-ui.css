@@ -1,0 +1,255 @@
+/* fal-ui.css — v1 (15 Dec 2026)
+   Drop-in base for every fal UI. Tokens and component classes are taken from the
+   live fal site (fal-site-system atlas, 02 Nov 2026). Do not edit values here;
+   add project CSS after this file instead.
+
+   Fonts: copy the /fonts folder from this kit next to this file.
+   Paths below are relative to this CSS file. */
+
+/* ------------------------------------------------------------------ fonts */
+
+
+
+
+
+
+/* ----------------------------------------------------------------- tokens */
+:root {
+  /* brand colours (names match the fal site) */
+  --brand-colors--black: #000000;
+  --brand-colors--white: #FFFFFF;
+  --brand-colors--dark-bronze: #403700;
+  --brand-colors--neon: #ADFF00;
+  --brand-colors--cyan: #99EDFF;
+  --brand-colors--pink: #FFC4D8;
+  --brand-colors--blue: #115EF3;
+  --brand-colors--pale-blue: #C5E9FF;
+  --brand-colors--glitch-blue: #3FB5FE;
+  --brand-colors--purple: #5718C0;
+  --brand-colors--dark-purple: #2C18AC;
+  --brand-colors--model-purple: #AB77FF;
+  --brand-colors--light-purple: #D5BBFF;
+  --brand-colors--dark-green: #004012;
+  --brand-colors--light-green: #F1FFD2;
+  --brand-colors--sage: #96AFAC;
+  --brand-colors--light-sage: #E5ECE7;
+  --brand-colors--light-brown: #D9D7CC;
+  --brand-colors--yellow: #FFFF00;
+  --brand-colors--light-yellow: #FFFFCC;
+  --brand-colors--red: #EC0648;
+
+  /* roles: use these in project code, not raw hex */
+  --page: var(--brand-colors--light-sage);
+  --surface: var(--brand-colors--white);
+  --surface-quiet: var(--brand-colors--light-brown);
+  --ink: var(--brand-colors--black);
+  --ink-muted: rgba(0, 0, 0, .55);
+  --rule: var(--brand-colors--sage);
+  --primary: var(--brand-colors--neon);
+  --primary-ink: var(--brand-colors--dark-bronze);
+  --primary-hover: #71A600;          /* site hover green */
+  --primary-hover-ink: var(--brand-colors--white);
+  --quiet-hover: #D9D9D9;            /* site quiet-button hover */
+  --focus: var(--brand-colors--black);
+  --error: var(--brand-colors--red);
+
+  /* type */
+  --font-ui: "Focal", Arial, sans-serif;
+  --font-text: "Focal Text", "Focal", Arial, sans-serif;
+  --font-mono: "HAL Timezone Mono", ui-monospace, "SF Mono", SFMono-Regular, Menlo, monospace;
+  --font-accent: "HAL Timezone", Arial, sans-serif;
+
+  /* scale (px for app/game UI; the website itself uses em) */
+  --fs-display: 72px;   /* page hero only */
+  --fs-h1: 48px;
+  --fs-title: 28px;     /* compact panel title / wordmark */
+  --fs-h2: 32px;
+  --fs-h3: 22px;
+  --fs-body: 16px;
+  --fs-ui: 15px;        /* buttons, tabs, controls */
+  --fs-small: 14px;
+  --fs-label: 12px;     /* mono labels, meta, timecode */
+
+  /* geometry */
+  --r-control: 2px;     /* buttons, chips, tabs, badges */
+  --r-panel: 4px;       /* cards, trays, media frames */
+  --hair: 1px;
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px;
+  --control-h: 36px;
+  --control-h-sm: 28px;
+  --control-h-lg: 48px;
+
+  /* motion */
+  --ease-out: cubic-bezier(.25, .46, .45, .94);
+  --ease-in: cubic-bezier(.55, .085, .68, .53);
+  --ease-expo: cubic-bezier(.23, 1, .32, 1);
+  --t-fast: .1s;
+  --t-med: .2s;
+  --t-panel: .3s;
+}
+
+/* ------------------------------------------------------------------- base */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: 400;
+  line-height: 1.25;
+  font-synthesis-weight: none;   /* never fake bold */
+}
+h1, h2, h3, h4 { margin: 0; font-weight: 500; text-wrap: balance; }
+p { margin: 0; font-family: var(--font-text); }
+.fal-display { font-size: var(--fs-display); line-height: .9; letter-spacing: -.04em; font-weight: 500; }
+.fal-title { font-size: 28px; line-height: .9; letter-spacing: -.04em; font-weight: 500; }
+.fal-h1 { font-size: var(--fs-h1); line-height: .9; letter-spacing: -.04em; font-weight: 500; }
+.fal-h2 { font-size: var(--fs-h2); line-height: 1; letter-spacing: -.02em; font-weight: 500; }
+.fal-h3 { font-size: var(--fs-h3); line-height: 1.05; letter-spacing: -.01em; font-weight: 500; }
+.fal-body { font-family: var(--font-text); font-size: var(--fs-body); line-height: 1.22; }
+.fal-small { font-family: var(--font-text); font-size: var(--fs-small); line-height: 1.22; }
+.fal-label { font-family: var(--font-mono); font-size: var(--fs-label); line-height: 1.26; color: var(--ink-muted); font-weight: 400; }
+.fal-num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+/* ----------------------------------------------------------------- layout */
+.fal-panel {
+  background: var(--surface);
+  border-radius: var(--r-panel);
+  padding: var(--s-4);
+  display: flex; flex-direction: column; gap: var(--s-3);
+}
+.fal-row { display: flex; align-items: center; gap: var(--s-3); flex-wrap: wrap; row-gap: var(--s-2); min-width: 0; }
+.fal-panel, .fal-panel > * { min-width: 0; }
+.fal-row--between { justify-content: space-between; }
+.fal-spacer { flex: 1; }
+
+/* rules: 1px dotted Sage, the recurring rhythm device */
+.fal-rule { border: 0; height: 1px; margin: 0; background-image: radial-gradient(circle, var(--rule) .6px, transparent .7px); background-size: 6px 1px; background-repeat: repeat-x; }
+.fal-rule--solid { background: var(--ink); height: 1px; }
+
+/* --------------------------------------------------------------- buttons */
+.fal-btn {
+  font-family: var(--font-ui); font-size: var(--fs-ui); font-weight: 500; line-height: 1; letter-spacing: -.01em;
+  height: var(--control-h-lg); padding: 0 1.625em;
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2);
+  border: 1px solid transparent; border-radius: var(--r-control);
+  cursor: pointer; text-decoration: none; white-space: nowrap;
+  transition: color .1s var(--ease-in), background-color .1s var(--ease-in), border-color .1s var(--ease-in);
+}
+.fal-btn--primary { background: var(--primary); border-color: var(--primary); color: var(--primary-ink); }
+.fal-btn--primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); color: var(--primary-hover-ink); }
+.fal-btn--secondary { background: var(--surface); border-color: var(--surface); color: var(--ink); }
+.fal-btn--secondary:hover { background: var(--brand-colors--light-sage); border-color: var(--brand-colors--light-sage); }
+.fal-btn--quiet { background: var(--brand-colors--light-sage); border-color: var(--brand-colors--light-sage); color: var(--ink); height: var(--control-h); padding: 0 1.25em; }
+.fal-btn--quiet:hover { background: var(--quiet-hover); border-color: var(--quiet-hover); }
+.fal-btn--sm { height: var(--control-h); padding: 0 1.25em; }
+.fal-btn--text { background: transparent; border-color: transparent; color: var(--ink); padding: 0; height: auto; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.fal-btn--text:hover { text-decoration-thickness: 2px; }
+.fal-btn:disabled, .fal-btn[aria-disabled="true"] { opacity: .4; cursor: not-allowed; }
+
+/* icon button: no fill at rest, sage on hover */
+.fal-icon-btn {
+  width: var(--control-h); height: var(--control-h);
+  display: inline-grid; place-items: center;
+  background: transparent; border: 0; border-radius: var(--r-control);
+  color: var(--ink); cursor: pointer;
+}
+.fal-icon-btn:hover { background: var(--brand-colors--light-sage); }
+.fal-icon-btn svg { width: 20px; height: 20px; stroke: currentColor; stroke-width: 1.5; fill: none; }
+
+/* ----------------------------------------------- tabs / segmented (sage tray) */
+.fal-tray {
+  display: inline-flex; align-items: center; gap: 0;
+  background: var(--brand-colors--light-sage);
+  border-radius: var(--r-panel);
+  padding: 4px;
+  font-size: var(--fs-ui); font-weight: 500; line-height: 1;
+}
+.fal-tray--full { display: flex; }
+.fal-tray--full > .fal-tab { flex: 1; }
+.fal-tab {
+  height: var(--control-h-sm);
+  padding: 0 1em;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: transparent; border: 0; border-radius: var(--r-control);
+  color: var(--ink-muted); font: inherit; cursor: pointer; white-space: nowrap;
+  transition: background-color var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out);
+}
+.fal-tab:hover { background: rgba(255, 255, 255, .5); color: var(--ink); }
+.fal-tab[aria-selected="true"], .fal-tab.is-active { background: var(--surface); color: var(--ink); }
+/* on a white panel the tray stays light sage; on a light-sage page put the tray inside a white panel */
+.fal-tab .fal-num { font-size: var(--fs-small); }
+
+/* ----------------------------------------------------- badges / tags */
+.fal-badge {
+  display: inline-flex; align-items: center;
+  font-family: var(--font-ui); font-size: var(--fs-small); font-weight: 500; line-height: .9;
+  padding: .325em; border-radius: var(--r-control);
+  white-space: nowrap;
+}
+/* light tint = fill, strong colour = ink (live site) */
+.fal-badge--neutral { background: var(--surface); color: var(--ink); }
+.fal-badge--sage { background: var(--brand-colors--light-sage); color: var(--ink); }
+.fal-badge--t2i { background: var(--brand-colors--light-purple); color: var(--brand-colors--model-purple); }   /* text→image, text→video */
+.fal-badge--fal { background: var(--brand-colors--light-purple); color: var(--brand-colors--dark-purple); }    /* "made on fal" in snowfal */
+.fal-badge--i2i { background: var(--brand-colors--pale-blue); color: var(--brand-colors--blue); }             /* image→image, image→3D */
+.fal-badge--r2v { background: var(--brand-colors--light-green); color: var(--brand-colors--dark-green); }    /* reference→video */
+.fal-badge--i2v { background: var(--brand-colors--pink); color: var(--ink); }                                 /* image→video */
+.fal-badge--mono { font-family: var(--font-mono); font-weight: 400; font-size: var(--fs-label); line-height: 1; padding: 6px 8px; }
+
+/* ------------------------------------------------ hero / feature field */
+/* the ONE colour field on a page: Feature CTA pairing = Cyan surface + Dark Bronze ink */
+.fal-hero { background: var(--brand-colors--cyan); color: var(--brand-colors--dark-bronze); border-radius: var(--r-panel); padding: var(--s-6); display: flex; flex-direction: column; gap: var(--s-4); }
+.fal-hero .fal-label { color: var(--brand-colors--dark-bronze); opacity: .7; }
+
+/* ---------------------------------------------------------------- media */
+.fal-media { position: relative; border-radius: var(--r-panel); overflow: hidden; background: var(--surface-quiet); aspect-ratio: 16 / 9; }
+.fal-media > img, .fal-media > video, .fal-media > canvas { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fal-media__tag { position: absolute; top: var(--s-3); }
+.fal-media__tag--left { left: var(--s-3); }
+.fal-media__tag--right { right: var(--s-3); }
+.fal-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+.fal-compare > .fal-media { border-radius: 0; }
+.fal-compare > .fal-media + .fal-media { border-left: 1px dotted var(--rule); }
+.fal-compare-wrap { border-radius: var(--r-panel); overflow: hidden; }
+
+/* ------------------------------------------------------- scrubber / timeline */
+.fal-scrub { position: relative; height: 40px; }
+.fal-scrub__track { position: absolute; left: 0; right: 0; top: 8px; height: 2px; background: var(--rule); }
+.fal-scrub__fill { position: absolute; left: 0; top: 8px; height: 2px; background: var(--ink); }
+.fal-scrub__mark { position: absolute; top: 4px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: var(--surface); border: 1.5px solid var(--ink); }
+.fal-scrub__label { position: absolute; top: 22px; transform: translateX(-50%); font-family: var(--font-mono); font-size: var(--fs-label); color: var(--ink-muted); white-space: nowrap; }
+.fal-scrub__head { position: absolute; top: 2px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: var(--ink); }
+
+/* ---------------------------------------------------------------- forms */
+.fal-field { display: flex; flex-direction: column; gap: var(--s-2); }
+.fal-field > label { font-size: var(--fs-small); font-weight: 500; }
+.fal-input {
+  min-height: var(--control-h-lg); padding: 8px 12px;
+  font-family: var(--font-ui); font-size: var(--fs-body); line-height: 1.5; color: var(--ink);
+  background: var(--surface); border: 1px solid var(--brand-colors--light-sage); border-radius: var(--r-panel);
+}
+.fal-input:focus { border-color: var(--brand-colors--light-sage); outline: none; }
+.fal-input:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.fal-msg { font-size: var(--fs-small); }
+.fal-msg--error { color: var(--error); }
+
+/* ---------------------------------------------------------- small screens */
+@media (max-width: 479px) {
+  .fal-panel { padding: var(--s-3); }
+  .fal-display { font-size: var(--fs-h1); }
+  .fal-hero { padding: var(--s-4); }
+  .fal-tab { padding: 0 .6em; }
+  .fal-btn { padding: 0 1.1em; }
+  .fal-tray--full > .fal-tab { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+}
+
+/* ---------------------------------------------------------------- focus */
+:where(button, a, [role="tab"], [tabindex]):focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+
+/* ------------------------------------------------------- reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; animation-iteration-count: 1 !important; }
+}

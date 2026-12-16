@@ -1,0 +1,1 @@
+export const worlds=[["fair","Winter fair"],["2","Sunset dunes"],["1","Sky islands"],["3","Tokyo roofs"],["lantern","Lanterns"],["9","Northern lights"],["0","Concrete park"],["7","Ice cave"],["4","Frozen falls"],["6","Silver birch"],["8","Knife ridge"],["5","Cloud nine"]];
